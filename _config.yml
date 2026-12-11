@@ -14,15 +14,18 @@
 paginate:            5
 
 # Build settings
+url: "https://vosko2049.github.io"
+baseurl: "/actividad21-2A"
+destination: docs
 markdown:            kramdown
 highlighter:         rouge
 permalink:           /:title
 plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title:		           'Lagrange'
+title:		           'Actividad21-2A'
 description:	       'a minimalist Jekyll theme'
-author:              'Paul Le'
+author:              'Bosco Perez'
 
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
